@@ -1,0 +1,3 @@
+{% load static %}<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="جابینو؛ آگهی‌های شغلی و فرصت‌های تازه"><title>{% block title %}جابینو | فرصت بعدی شما{% endblock %}</title><link rel="stylesheet" href="{% static 'css/style.css' %}"><script defer src="{% static 'js/main.js' %}"></script></head>
+<body>{% include "partials/navbar.html" %}<main>{% if messages %}<div class="container messages">{% for message in messages %}<div class="message">{{ message }}<button class="dismiss" aria-label="بستن پیام">×</button></div>{% endfor %}</div>{% endif %}{% block content %}{% endblock %}</main>{% include "partials/footer.html" %}</body></html>
